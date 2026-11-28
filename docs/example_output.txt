@@ -1,0 +1,21 @@
+SOLUSDT 1h: 17520 candles, 2024-11-28 to 2026-11-28
+
+Out-of-sample windows (each starts flat with $1000):
+window                        zero     real       2x   hold %  trades  params chosen on train
+2025-05-13 - 2025-07-15      -8.3    -57.1   -102.4    -10.1      22  {'lookback': 40, 'trend_len': 50}
+2025-07-15 - 2025-09-15     183.7     47.9    -20.0     45.6      30  {'lookback': 40, 'trend_len': 200}
+2025-09-15 - 2025-11-17      26.5   -102.2   -147.2    -39.7      22  {'lookback': 20, 'trend_len': 100}
+2025-11-17 - 2026-01-18     -65.1   -141.1   -211.0      1.3      36  {'lookback': 20, 'trend_len': 50}
+2026-01-18 - 2026-03-22      82.4     24.7    -31.1    -37.8      25  {'lookback': 20, 'trend_len': 50}
+2026-03-22 - 2026-05-23      45.8    -49.9   -148.8     -4.8      38  {'lookback': 20, 'trend_len': 50}
+2026-05-23 - 2026-07-25      35.1    -28.9    -54.8    -12.2      30  {'lookback': 10, 'trend_len': 50}
+2026-07-25 - 2026-09-25     183.0     86.6      0.9     63.6      37  {'lookback': 20, 'trend_len': 50}
+2026-09-25 - 2026-11-27     -95.5   -142.0   -186.1    -39.6      22  {'lookback': 20, 'trend_len': 50}
+
+Totals across windows (net P&L in $, per $1000 start each window):
+  zero costs          387.6   profitable windows: 6/9
+  realistic costs    -362.0   profitable windows: 3/9
+  2x costs           -900.4   profitable windows: 1/9
+  costs paid (fees+slippage) in realistic runs: $588.5 over 262 trades
+
+Results depend on the data window. This is a demonstration, not a recommendation.
