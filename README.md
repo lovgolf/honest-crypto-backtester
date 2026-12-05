@@ -1,3 +1,5 @@
+![banner](assets/banner.png)
+
 # honest-crypto-backtester
 
 A small Python backtester built around one idea: **a backtest should be harder on your strategy than the real market is.**
@@ -54,6 +56,18 @@ no taxes). It is a teaching tool and a sanity check, not a production simulator.
 
 For education and research only. **Not financial advice.** No profit is promised or implied; the example strategy is
 there to demonstrate the engine and loses money in the sample run. Past results do not predict future results.
+
+## More free tools
+
+Read-only research tools from the same author. None of them trade, sign or need a wallet.
+
+- [solana-token-safety-check](https://github.com/lovgolf/solana-token-safety-check): mint/freeze authority, transfer fee, LP locked %, top holders for any Solana token
+- [liquidity-volume-check](https://github.com/lovgolf/liquidity-volume-check): 24h volume vs pool liquidity, with a wash-volume warning
+- [trading-repo-safety-scanner](https://github.com/lovgolf/trading-repo-safety-scanner): scan a "free trading bot" repo for key-stealing code before you run it
+- [backtest-fee-reality-check](https://github.com/lovgolf/backtest-fee-reality-check): see how fees and slippage turn a "winning" backtest into a loser
+- [lookahead-bias-checker](https://github.com/lovgolf/lookahead-bias-checker): find backtests that secretly use tomorrow's price
+- [awesome-solana-token-safety](https://github.com/lovgolf/awesome-solana-token-safety): free checks to run before buying a Solana token, and their limits
+- [solana-rugcheck-toolkit](https://github.com/lovgolf/solana-rugcheck-toolkit) · [paper-trading-bot-template](https://github.com/lovgolf/paper-trading-bot-template) · [crypto-trading-research-notes](https://github.com/lovgolf/crypto-trading-research-notes)
 
 ## License
 
