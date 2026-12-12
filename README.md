@@ -2,6 +2,8 @@
 
 # honest-crypto-backtester
 
+[![tests](https://github.com/lovgolf/honest-crypto-backtester/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/honest-crypto-backtester/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A small Python backtester built around one idea: **a backtest should be harder on your strategy than the real market is.**
 It charges fees and slippage on every fill and never assumes you got the best price a candle printed.
 
